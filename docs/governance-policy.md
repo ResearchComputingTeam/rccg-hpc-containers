@@ -1,0 +1,134 @@
+# RCCG HPC Container Platform — Governance Policy
+
+**Version:** 1.0  
+**Status:** Approved  
+**Owner:** RCCG, HBKU
+
+## 1. Purpose
+
+Establish a consistent, maintainable governance framework for managing scientific container images across RCCG HPC clusters.
+
+## 2. Image classification
+
+Images are classified by their primary purpose:
+
+- `base`: General-purpose scientific environments.
+- `application`: Specific scientific applications.
+- `custom`: Specialized research environments.
+
+Technical capabilities (CPU, GPU, MPI, CUDA, RDMA, etc.) are recorded separately as metadata.
+
+Cluster compatibility is also independent of image classification.
+
+## 3. Naming and versioning
+
+Use lowercase, descriptive, hyphen-separated identifiers.
+
+Format:
+
+`<software-or-purpose>-<variant>-<upstream-version>`
+
+Examples:
+- `e4s-cpu-25.11`
+- `e4s-cpu-hpcx-25.11`
+
+RCCG revisions distinguish internally maintained modifications or rebuilds:
+
+- `r1`, `r2`, etc.
+
+Every revision represents a distinct artifact with its own checksum. Released artifacts must never be overwritten.
+
+## 4. Catalogue status
+
+Three statuses are defined:
+
+- **Experimental:** Under development or validation; not officially supported.
+- **Approved:** Validated and available to researchers.
+- **Deprecated:** Retained for reproducibility but no longer recommended for new work.
+
+An image may return to Approved following revalidation.
+
+## 5. Ownership
+
+Two ownership models:
+
+- **RCCG-maintained:** RCCG manages documentation, validation, updates and lifecycle.
+- **Researcher-maintained:** The researcher is responsible for the image and its reproducibility.
+
+Ownership is independent of approval status. Researcher-maintained images may be approved for shared use following the appropriate validation process and agreement on maintenance responsibilities.
+
+## 6. Approval criteria
+
+Mandatory validation:
+
+- Image integrity and SHA256 checksum.
+- Successful container execution.
+- Documentation and software inventory.
+- Source and build provenance.
+- Compatibility with at least one declared target cluster.
+- Appropriate permissions and filesystem access.
+- Identified owner and revision.
+
+Additional validation is required according to declared capabilities, including MPI, GPU, CUDA, RDMA, application functionality and parallel I/O.
+
+Only capabilities explicitly claimed by an image need to be validated.
+
+## 7. Support model
+
+Three support levels:
+
+- **RCCG Supported:** RCCG maintains the image and provides reasonable technical support.
+- **Community Supported:** Available for use, but maintenance and application-level support are not guaranteed by RCCG.
+- **Unsupported:** No operational support commitment.
+
+Support does not imply responsibility for scientific correctness or every application's internal behavior.
+
+## 8. Lifecycle and immutability
+
+The standard lifecycle is:
+
+`Import/Build → Experimental → Validation → Approved → Deprecated → Archived`
+
+Key rules:
+
+- Approved images are immutable.
+- Modifications produce new revisions or versions.
+- Derivatives are separate images; parent images remain untouched.
+- Deployment requires checksum verification.
+- Deprecated images are retained for reproducibility.
+- Experimental images are subject to temporary-storage cleanup.
+- Researcher derivatives are subject to agreed storage quotas and retention policies.
+
+Actual retention periods and storage arrangements are defined separately.
+
+## 9. Catalogue metadata
+
+Every catalogue entry should identify:
+
+- Image ID, classification and version.
+- Description and intended use.
+- Ownership, status and support level.
+- Architecture and operating system.
+- Installed software and versions.
+- MPI, GPU and other technical capabilities.
+- Supported clusters.
+- SIF artifact filename, size and SHA256 checksum.
+- Build source and provenance.
+- SharePoint artifact location.
+- Known limitations and explanations.
+
+Known limitations must be explicitly documented. Limitations do not automatically prevent approval if the image's declared functionality is correctly validated.
+
+## 10. Architectural principles
+
+- GitHub is the catalogue and configuration source of truth.
+- SharePoint stores approved SIF artifacts and historical backups.
+- Cluster storage holds deployed images.
+- Golden images are immutable.
+- Modules and wrappers provide the user-facing interface.
+- Image artifacts and cluster-specific launch configurations remain separate.
+- RCCG maintains shared images without assuming responsibility for every researcher-created environment.
+
+---
+
+**Governance approval:** RCCG Phase 1 baseline, December 2026.

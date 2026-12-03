@@ -1,0 +1,50 @@
+
+id:
+name:
+version:
+revision:
+
+classification: 
+
+description: >
+
+owner:
+
+catalogue:
+  status:
+  support:
+
+system:
+  architecture:
+  operating_system:
+
+software:
+  - name:
+    version:
+    variant:
+
+capabilities:
+  cpu: 
+  gpu: 
+  mpi:
+    enabled: 
+    implementation: 
+  rdma: 
+
+
+limitations:
+  - feature:
+    impact: 
+    explanation: >
+
+artifact:
+  format: 
+  filename:
+  revision: 
+  sha256:
+  size:
+  archive:
+
+provenance:
+  source: 
+  build_recipe:

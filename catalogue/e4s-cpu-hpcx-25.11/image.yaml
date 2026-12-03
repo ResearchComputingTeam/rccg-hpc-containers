@@ -1,0 +1,69 @@
+
+id: e4s-cpu-hpcx-25.11
+name: E4S CPU with HPC-X
+version: "25.11"
+revision: r1
+
+classification: base
+
+description: >
+  E4S CPU environment with an embedded HPC-X
+  installation for HPC workloads.
+
+owner: rccg
+
+catalogue:
+  status: approved
+  support: rccg-supported
+
+system:
+  architecture: x86_64
+  operating_system: Ubuntu 24.04
+
+software:
+  - name: E4S
+    version: "25.11"
+    variant: cpu
+
+  - name: Spack
+    version: "1.0.2"
+
+  - name: HPC-X
+    version: "2.25.1"
+    variant: embedded
+
+  - name: Open MPI
+    version: "4.1.9a1"
+    variant: HPC-X
+
+  - name: UCX
+    version: "1.20.0"
+    variant: HPC-X
+
+capabilities:
+  cpu: true
+  gpu: false
+  mpi:
+    enabled: true
+    implementation: HPC-X Open MPI
+  rdma: false
+
+limitations:
+  - feature: RDMA over InfiniBand
+    impact: Not supported
+    explanation: >
+      The current Apptainer user-namespace execution
+      configuration prevents access to RDMA device nodes.
+      Multi-node MPI over TCP/IPoIB is validated and working.
+
+artifact:
+  format: sif
+  filename: e4s-cpu-hpcx-25.11.sif
+  revision: r1
+  sha256: "<SHA256>"
+  size: "<SIZE>"
+  archive: "<SHAREPOINT_LOCATION>"
+
+provenance:
+  source: e4s-cpu-25.11
+  build_recipe: recipes/definitions/e4s-cpu-hpcx.def
