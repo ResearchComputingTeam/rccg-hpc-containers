@@ -11,12 +11,14 @@ This image remains experimental and is not approved.
 ## System information
 
 - Architecture: x86_64
-- Operating system: Ubuntu 24.04
+- Operating system: Ubuntu 24.04.3 LTS (Ubuntu 24.04 series)
 
 ## Software inventory
 
 - E4S 25.11 (CPU variant)
 - Spack 1.0.2
+- MPICH 4.3.1 and Open MPI 5.0.8 (present in the Spack inventory; MPI
+  capability remains unassessed)
 
 ## Declared capabilities
 
@@ -35,17 +37,23 @@ cluster-specific implementation.
 
 ## Known limitations
 
-Not yet documented.
+No additional limitations have been established in the available catalogue
+evidence. GPU, MPI and RDMA remain unassessed.
 
 ## Artifact and revision
 
-The SIF filename and revision are recorded in `image.yaml`. SHA256 checksum,
-artifact size and SharePoint archive location remain placeholders. The entry is
-experimental and unsupported.
+The SIF filename is `e4s-cpu-x86_64-25.11.sif`; the catalogue revision is r1.
+Its SHA256 is
+`1d343157537be03f867ebb0a3a8144c396ee32fbdab625cdab5e1283ee3c9a5e` and its
+size is 16,200,159,232 bytes. The approved SharePoint archive location has not
+been provided. The entry is experimental and unsupported.
 
 ## Provenance
 
-Source image: `ecpe4s/e4s-cpu:25.11`. A build recipe is not recorded.
+Source image: `docker.io/ecpe4s/e4s-cpu:25.11`, with OCI base digest
+`sha256:0adb68a212b46def99d93582693b3ec72134328511643633e5b6c5a129fa7a9b`.
+No build recipe is recorded in the repository. Spack 1.0.2 was confirmed by
+sourcing its setup environment and querying its version.
 
 ## Usage
 

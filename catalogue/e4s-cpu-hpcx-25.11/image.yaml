@@ -28,6 +28,14 @@ software:
   - name: Spack
     version: "1.0.2"
 
+  - name: MPICH
+    version: "4.3.1"
+    variant: Spack
+
+  - name: Open MPI
+    version: "5.0.8"
+    variant: Spack
+
   - name: HPC-X
     version: "2.25.1"
     variant: embedded
@@ -46,23 +54,22 @@ capabilities:
   mpi:
     enabled: true
     implementation: HPC-X Open MPI
-  rdma: false
+  rdma: true
 
 limitations:
-  - feature: RDMA over InfiniBand
-    impact: Not supported
+  - feature: NUMA library availability
+    impact: NUMA-aware behavior has not been assessed
     explanation: >
-      The current Apptainer user-namespace execution
-      configuration prevents access to RDMA device nodes.
-      Multi-node MPI over TCP/IPoIB is validated and working.
+      The appropriate host NUMA library is not exposed inside the container.
+      This did not prevent MPI communication or data validation.
 
 artifact:
   format: sif
   filename: e4s-cpu-hpcx-25.11.sif
-  sha256: "<SHA256>"
-  size: "<SIZE>"
+  sha256: "02ca53f053b7ee786ee961b031c5fd44d0c0e2f48afef152b6974b525e9a16d1"
+  size: "16746573824"
   archive: "<SHAREPOINT_LOCATION>"
 
 provenance:
   source: e4s-cpu-25.11
-  build_recipe: recipes/definitions/e4s-cpu-hpcx.def
+  build_recipe: null

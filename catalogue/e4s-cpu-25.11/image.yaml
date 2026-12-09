@@ -26,6 +26,14 @@ software:
   - name: Spack
     version: "1.0.2"
 
+  - name: MPICH
+    version: "4.3.1"
+    variant: Spack
+
+  - name: Open MPI
+    version: "5.0.8"
+    variant: Spack
+
 capabilities:
   cpu: true
   gpu: null
@@ -38,11 +46,11 @@ limitations: []
 
 artifact:
   format: sif
-  filename: e4s-cpu-25.11.sif
-  sha256: "<SHA256>"
-  size: "<SIZE>"
+  filename: e4s-cpu-x86_64-25.11.sif
+  sha256: "1d343157537be03f867ebb0a3a8144c396ee32fbdab625cdab5e1283ee3c9a5e"
+  size: "16200159232"
   archive: "<SHAREPOINT_LOCATION>"
 
 provenance:
-  source: ecpe4s/e4s-cpu:25.11
+  source: docker.io/ecpe4s/e4s-cpu:25.11@sha256:0adb68a212b46def99d93582693b3ec72134328511643633e5b6c5a129fa7a9b
   build_recipe: null
