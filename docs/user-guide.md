@@ -1,30 +1,41 @@
-# User guide
+# Researcher user guide
 
 ## Finding an image
 
-Browse `catalogue/` for image metadata and image-specific documentation.
-Each image's `image.yaml` is the structured catalogue record; its README
-describes intended use and any image-specific notes.
+GitHub is the catalogue and configuration source of truth. SharePoint is the
+approved SIF archive and backup, while cluster storage contains deployed
+images.
+
+Browse [`catalogue/`](../catalogue/) and read an image's README and `image.yaml`
+before use. Check its catalogue status, support level, declared capabilities
+and limitations. A catalogue entry alone does not mean an image is approved or
+available on a cluster.
+
+Capability values mean `true` is validated and supported, `false` is assessed
+and unavailable or unsupported, and `null` is unassessed or not established.
+An experimental image is not an approved image.
+
+Cluster-specific launch configuration, when implemented, is kept under that
+image's `launch/<cluster>/` directory. Only a directory containing a
+configuration or documented implementation indicates a configured target.
+An empty directory is not evidence of compatibility.
 
 ## Using an image
 
-1. Review the image documentation, declared capabilities, and known
-   limitations.
-2. Confirm that the image status and support level meet your needs.
-3. Use the launch configuration for your target cluster, where one is
-   available.
-4. Verify the artifact checksum against the published metadata before use.
+The repository currently documents no researcher-facing module names, wrapper
+commands or deployment paths. The modules and wrappers described in the
+platform architecture are the planned user interface; consult RCCG guidance for
+current access instructions.
 
-Cluster-specific launch configuration belongs under the image's `launch/`
-directory. Do not assume a configuration for one cluster applies to another.
+When verified artifact details are available, compare the deployed SIF's
+SHA256 checksum with the catalogue metadata before use. Placeholder or missing
+metadata cannot be used for verification.
 
-## Contributing an image
+## Proposing an image
 
-1. Copy the files in `templates/` into a new directory under `catalogue/`.
-2. Fill in metadata using verified values and document intended use,
-   dependencies, and known limitations.
-3. Add build definitions and scripts under `recipes/` as appropriate.
-4. Provide provenance and validation evidence required by the
-   [governance policy](governance-policy.md).
-5. Request review before changing the image's status or presenting it as
-   approved for use.
+Use the files in [`templates/`](../templates/) as a starting point for a
+catalogue proposal. Record verified software, capabilities, limitations,
+artifact details and provenance. Add a `launch/<cluster>/` directory only
+with a real configuration or documented implementation. Follow the
+[governance policy](governance-policy.md) for validation and approval; do not
+present an experimental entry as approved for use.

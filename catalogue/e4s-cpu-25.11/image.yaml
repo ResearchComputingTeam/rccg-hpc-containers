@@ -1,20 +1,48 @@
 id: e4s-cpu-25.11
-classification: TODO
+name: E4S CPU
 version: "25.11"
-description: TODO
-status: Experimental
-ownership: TODO
-support_level: TODO
-architecture: TODO
-operating_system: TODO
-software: []
-capabilities: []
-supported_clusters: []
+revision: r1
+
+classification: base
+
+description: >
+  E4S CPU image variant, version 25.11.
+
+owner: rccg
+
+catalogue:
+  status: experimental
+  support: unsupported
+
+system:
+  architecture: x86_64
+  operating_system: Ubuntu 24.04
+
+software:
+  - name: E4S
+    version: "25.11"
+    variant: cpu
+
+  - name: Spack
+    version: "1.0.2"
+
+capabilities:
+  cpu: true
+  gpu: null
+  mpi:
+    enabled: null
+    implementation: null
+  rdma: null
+
+limitations: []
+
 artifact:
-  filename: TODO
-  size: TODO
-  sha256: TODO
+  format: sif
+  filename: e4s-cpu-25.11.sif
+  sha256: "<SHA256>"
+  size: "<SIZE>"
+  archive: "<SHAREPOINT_LOCATION>"
+
 provenance:
-  source: TODO
-  build: TODO
-known_limitations: []
+  source: ecpe4s/e4s-cpu:25.11
+  build_recipe: null

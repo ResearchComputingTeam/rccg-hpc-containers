@@ -1,50 +1,47 @@
+id: example-image-1.0
+name: Example Image
+version: "1.0"
+revision: r1
 
-id:
-name:
-version:
-revision:
-
-classification: 
+classification: base
 
 description: >
+  Short description of the image.
 
-owner:
+owner: rccg
 
 catalogue:
-  status:
-  support:
+  status: experimental
+  support: unsupported
 
 system:
-  architecture:
-  operating_system:
+  architecture: x86_64
+  operating_system: Ubuntu 24.04
 
 software:
-  - name:
-    version:
-    variant:
+  - name: Example Software
+    version: "1.0"
+    variant: example-variant
 
+# true = validated and supported; false = assessed and unavailable or
+# unsupported; null = unassessed or no claim established.
 capabilities:
-  cpu: 
-  gpu: 
+  cpu: null
+  gpu: null
   mpi:
-    enabled: 
-    implementation: 
-  rdma: 
+    enabled: null
+    implementation: null
+  rdma: null
 
-
-limitations:
-  - feature:
-    impact: 
-    explanation: >
+limitations: []
 
 artifact:
-  format: 
-  filename:
-  revision: 
-  sha256:
-  size:
-  archive:
+  format: sif
+  filename: example-image-1.0.sif
+  sha256: "<SHA256>"
+  size: "<SIZE>"
+  archive: "<SHAREPOINT_LOCATION>"
 
 provenance:
-  source: 
-  build_recipe:
+  source: null
+  build_recipe: null

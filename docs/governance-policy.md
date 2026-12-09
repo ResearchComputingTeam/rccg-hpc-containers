@@ -65,7 +65,9 @@ Mandatory validation:
 - Successful container execution.
 - Documentation and software inventory.
 - Source and build provenance.
-- Compatibility with at least one declared target cluster.
+- Compatibility with at least one target cluster, documented through
+  `launch/<cluster>/` when a cluster-specific configuration or implementation
+  is required.
 - Appropriate permissions and filesystem access.
 - Identified owner and revision.
 
@@ -111,13 +113,15 @@ Every catalogue entry should identify:
 - Architecture and operating system.
 - Installed software and versions.
 - MPI, GPU and other technical capabilities.
-- Supported clusters.
+- Cluster-specific runtime configurations under `launch/<cluster>/`, when they exist.
 - SIF artifact filename, size and SHA256 checksum.
 - Build source and provenance.
 - SharePoint artifact location.
 - Known limitations and explanations.
 
 Known limitations must be explicitly documented. Limitations do not automatically prevent approval if the image's declared functionality is correctly validated.
+
+There is no separate supported-clusters or compatibility list in `image.yaml`. The `launch/` directory is the standard location for cluster-specific runtime configurations. A `launch/<cluster>/` subdirectory represents a documented configuration or implementation, not an empty placeholder. Capability validation is recorded separately from cluster-specific launch configuration.
 
 ## 10. Architectural principles
 

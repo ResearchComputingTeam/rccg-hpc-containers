@@ -13,8 +13,8 @@ description: >
 owner: rccg
 
 catalogue:
-  status: approved
-  support: rccg-supported
+  status: experimental
+  support: unsupported
 
 system:
   architecture: x86_64
@@ -42,7 +42,7 @@ software:
 
 capabilities:
   cpu: true
-  gpu: false
+  gpu: null
   mpi:
     enabled: true
     implementation: HPC-X Open MPI
@@ -59,7 +59,6 @@ limitations:
 artifact:
   format: sif
   filename: e4s-cpu-hpcx-25.11.sif
-  revision: r1
   sha256: "<SHA256>"
   size: "<SIZE>"
   archive: "<SHAREPOINT_LOCATION>"
