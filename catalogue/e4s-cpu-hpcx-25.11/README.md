@@ -25,21 +25,22 @@ This image remains experimental and is not approved.
 
 CPU and HPC-X Open MPI are validated and supported. GPU capability is
 unassessed. RDMA over InfiniBand is assessed as unsupported in the current
-Apptainer user-namespace execution configuration. Capability values mean:
+container execution configuration. Capability values mean:
 `true` is validated and supported, `false` is assessed and unavailable or
 unsupported, and `null` is unassessed or not established. Two-node MPI over
 TCP/IPoIB validation does not establish RDMA support.
 
 ## Cluster launch configurations
 
-`launch/acc/` documents the established ACC validation context: two-node MPI
-over TCP/IPoIB. It does not provide a launch script or runtime configuration.
-See [ACC validation context](launch/acc/README.md).
+`launch/acc/` documents the established Azure CycleCloud environment validation
+context: two-node MPI over TCP/IPoIB. It does not provide a launch script or
+runtime configuration.
+See [Azure CycleCloud validation context](launch/acc/README.md).
 
 ## Known limitations
 
-RDMA over InfiniBand is not supported in the current Apptainer user-namespace
-execution configuration because it prevents access to RDMA device nodes.
+RDMA over InfiniBand is not supported in the current container execution
+configuration.
 Multi-node MPI over TCP/IPoIB has been validated and is working.
 
 ## Artifact and revision
