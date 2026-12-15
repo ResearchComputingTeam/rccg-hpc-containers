@@ -16,8 +16,10 @@ images.
   interface. Their commands and names are documented when implemented.
 
 The catalogue describes and governs artifacts; it is not a container registry.
-Build or import artifacts are archived in SharePoint, deployed to cluster
-storage after review, and then exposed through the cluster's user interface.
+Build or import artifacts are archived in SharePoint and deployed to cluster
+storage for controlled publication through the cluster's user interface.
+Selected experimental images may be published for researcher early access
+before formal approval; incoming or unfinished staging files are not exposed.
 Approved artifacts are immutable: a rebuild or modification receives a new
 revision and checksum. The lifecycle is Import/Build, Experimental, Validation,
 Approved, Deprecated, then Archived. See the [governance policy](docs/governance-policy.md).

@@ -42,11 +42,42 @@ Every revision represents a distinct artifact with its own checksum. Released ar
 
 Three statuses are defined:
 
-- **Experimental:** Under development or validation; not officially supported.
-- **Approved:** Validated and available to researchers.
+- **Experimental:** Passed initial technical checks but has not completed the
+  applicable RCCG approval and validation process. RCCG may publish selected
+  images for researcher early access and real-workload testing. Experimental
+  status does not mean an image is broken or untrusted.
+- **Approved:** Completed the applicable RCCG approval criteria and is
+  available for general researcher use under the validation and support
+  commitments documented in the catalogue.
 - **Deprecated:** Retained for reproducibility but no longer recommended for new work.
 
 An image may return to Approved following revalidation.
+
+## Experimental Image Early Access
+
+Early access lets researchers use selected experimental images with genuine
+research workloads and provide feedback before the full approval process is
+complete. Researcher access does not itself constitute formal approval.
+
+RCCG may publish an experimental image when it has passed initial technical
+checks and its intended use, known limitations, incomplete validation and
+available evidence are documented. Only deliberately published candidates are
+made visible for early access; incoming or unfinished staging files are not
+published.
+
+Before use, researchers should review the image documentation and known
+limitations, assess whether the image is suitable for their workload, and
+protect important research data. Researchers are encouraged to report bugs,
+compatibility problems, performance issues and other unexpected behaviour
+through the existing RCCG support/reporting channel. They should assess
+suitability independently for critical workloads.
+
+RCCG documents known limitations and incomplete validation, reviews feedback,
+and determines whether fixes, a new revision, additional validation or
+withdrawal are appropriate. If the image completes the applicable approval
+criteria, RCCG may transition it to Approved. Until then, its experimental
+status and documented support classification remain distinct; experimental
+does not mean broken or untrusted.
 
 ## 5. Ownership
 

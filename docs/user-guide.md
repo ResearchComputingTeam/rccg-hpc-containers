@@ -11,6 +11,20 @@ before use. Check its catalogue status, support level, declared capabilities
 and limitations. A catalogue entry alone does not mean an image is approved or
 available on a cluster.
 
+An **experimental** image has passed initial technical checks but has not
+completed RCCG's full approval and validation process. Selected experimental
+images may be available for early access and real-workload testing. Review the
+image documentation and known limitations before use, and assess whether it is
+suitable for your work. Researchers are encouraged to report bugs,
+compatibility problems, performance issues and other unexpected behaviour
+through the existing RCCG support/reporting channel. Protect important research
+data and assess suitability independently for critical workloads.
+
+An **approved** image has completed the applicable RCCG approval criteria and
+is available for general researcher use with the validation and support
+commitments documented in the catalogue. Experimental means approval is
+incomplete; it does not mean the image is broken or untrusted.
+
 Capability values mean `true` is validated and supported, `false` is assessed
 and unavailable or unsupported, and `null` is unassessed or not established.
 An experimental image is not an approved image.
