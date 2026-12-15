@@ -71,7 +71,7 @@ The SIF filename is `e4s-cpu-hpcx-25.11.sif`; the catalogue revision is r1.
 Its SHA256 is
 `02ca53f053b7ee786ee961b031c5fd44d0c0e2f48afef152b6974b525e9a16d1` and its
 size is 16,746,573,824 bytes. The approved SharePoint archive location has not
-been provided. Catalogue status and support are experimental and unsupported.
+been provided. Catalogue status is experimental and support is RCCG-supported.
 
 ## Provenance
 

@@ -12,7 +12,7 @@ owner: rccg
 
 catalogue:
   status: experimental
-  support: unsupported
+  support: rccg-supported
 
 system:
   architecture: x86_64
