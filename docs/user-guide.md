@@ -11,6 +11,10 @@ before use. Check its catalogue status, support level, declared capabilities
 and limitations. A catalogue entry alone does not mean an image is approved or
 available on a cluster.
 
+The `owner` field identifies the responsible organisation, group or researcher;
+`maintenance.model` tells you whether RCCG or the named owner maintains the
+image. The catalogue's support level describes the available support commitment.
+
 An **experimental** image has passed initial technical checks but has not
 completed RCCG's full approval and validation process. Selected experimental
 images may be available for early access and real-workload testing. Review the
@@ -36,10 +40,13 @@ An empty directory is not evidence of compatibility.
 
 ## Using an image
 
-The repository currently documents no researcher-facing module names, wrapper
-commands or deployment paths. The modules and wrappers described in the
-platform architecture are the planned user interface; consult RCCG guidance for
-current access instructions.
+The repository documents the E4S Environment Module `e4s/25.11` and helper
+commands `e4s list`, `e4s run PKG[,PKG...] CMD [ARGS...]`, and
+`e4s shell [PKG[,PKG...]]`. The module explicitly identifies the environment
+as experimental. Consult current RCCG guidance for access instructions.
+Documented command checks do not establish a completed Quantum ESPRESSO
+calculation, a tested interactive `e4s shell` workflow, or a complete Slurm
+batch workload.
 
 When verified artifact details are available, compare the deployed SIF's
 SHA256 checksum with the catalogue metadata before use. Placeholder or missing

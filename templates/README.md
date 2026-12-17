@@ -12,6 +12,15 @@ Describe the image's intended workloads and audience.
 
 List the installed software and versions recorded in `image.yaml`.
 
+## Ownership and maintenance
+
+`owner` identifies the responsible organisation, research group or researcher.
+`maintenance.model` identifies who maintains the image: `rccg-maintained` means
+RCCG manages documentation, validation, updates and lifecycle;
+`researcher-maintained` means the named owner is responsible for the image and
+its reproducibility. These are separate concepts. Do not infer maintenance
+responsibility from the owner name alone.
+
 ## Declared capabilities
 
 Summarize declared CPU, GPU, MPI and RDMA functionality. Use `true` only for

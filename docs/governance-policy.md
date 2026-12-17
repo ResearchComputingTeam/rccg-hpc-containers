@@ -79,14 +79,17 @@ criteria, RCCG may transition it to Approved. Until then, its experimental
 status and documented support classification remain distinct; experimental
 does not mean broken or untrusted.
 
-## 5. Ownership
+## 5. Ownership and maintenance
 
-Two ownership models:
+`owner` identifies the responsible organisation, research group or researcher.
+`maintenance.model` records who maintains the image:
 
-- **RCCG-maintained:** RCCG manages documentation, validation, updates and lifecycle.
-- **Researcher-maintained:** The researcher is responsible for the image and its reproducibility.
+- `rccg-maintained`: RCCG manages documentation, validation, updates and lifecycle.
+- `researcher-maintained`: The named researcher or group is responsible for the image and its reproducibility.
 
-Ownership is independent of approval status. Researcher-maintained images may be approved for shared use following the appropriate validation process and agreement on maintenance responsibilities.
+Ownership, maintenance responsibility and approval status are independent.
+Researcher-maintained images may be approved for shared use following the
+appropriate validation process and agreement on maintenance responsibilities.
 
 ## 6. Approval criteria
 
@@ -141,6 +144,7 @@ Every catalogue entry should identify:
 - Image ID, classification and version.
 - Description and intended use.
 - Ownership, status and support level.
+- Maintenance model (`maintenance.model`).
 - Architecture and operating system.
 - Installed software and versions.
 - MPI, GPU and other technical capabilities.
@@ -148,7 +152,7 @@ Every catalogue entry should identify:
 - SIF artifact filename, size and SHA256 checksum.
 - Build source and provenance.
 - SharePoint artifact location.
-- Known limitations and explanations.
+- Known limitations and explanations, recorded in `limitations`.
 
 Known limitations must be explicitly documented. Limitations do not automatically prevent approval if the image's declared functionality is correctly validated.
 

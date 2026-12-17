@@ -10,6 +10,9 @@ description: >
 
 owner: rccg
 
+maintenance:
+  model: rccg-maintained
+
 catalogue:
   status: experimental
   support: rccg-supported
